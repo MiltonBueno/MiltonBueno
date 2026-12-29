@@ -1,39 +1,16 @@
-## Welcome! I'm Milton Bueno 😃
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Milton Bueno. Java and Spring Boot backend developer, also building Flutter apps. REST APIs, messaging and system integrations. Software developer since 2021. São Paulo, Brazil." width="840"></picture>
 
-- 👀 Interested in mobile app development
-- 💻 Currently developing with flutter
-- 📚 Willing to learn even more
-- 👨‍💻 Here are some concepts and technologies I enjoy using in my projects: Clean Code, Bloc, Streams, Animations, RESTful APIs, HTTP requests, SharedPreferences, and more.
-  
-<a href="https://github.com/MiltonBueno/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=MiltonBueno&count_private=true&hide=contribs&show_icons=true&theme=transparent" />
-</a>
-<a href="https://github.com/MiltonBueno/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MiltonBueno&layout=compact&theme=transparent" />
-</a>
+<a href="https://www.linkedin.com/in/milton-bueno-911951159"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn" width="104"></picture></a> <a href="mailto:miltonjunior17@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email" width="82"></picture></a>
 
-##
+### What I work with
 
-<div>
-  <a href="https://github.com/MiltonBueno" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-  <a href="https://stackoverflow.com/users/16593992/milton-bueno" target="_blank"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" target="_blank"></a>
-  <a href="https://play.google.com/store/apps/developer?id=MiltonJunior" target="_blank"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/milton-bueno-911951159" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="mailto:miltonjunior17@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Backend: Java, Spring Boot, REST APIs, Kafka, PostgreSQL, JPA and Hibernate. Mobile: Flutter, Dart, BLoC, RxDart, Firebase, Supabase. Practices: unit testing, Clean Code, SOLID, hexagonal architecture." width="840"></picture>
 
-<!---
-MiltonBueno/MiltonBueno is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
+### Selected projects
 
-bg_color=45,C9D7FA,EBDBFD
-bg_color=45,A1C0DC,B19CD9
+<a href="https://github.com/MiltonBueno/Challenge_2_Banco"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-banking-api-dark.svg"><img src="assets/card-banking-api-light.svg" alt="Banking REST API: accounts, transfers, fees and night-time limits. Java 21, Spring Boot, JPA." width="410"></picture></a> <a href="https://github.com/MiltonBueno/Tractian-Challenge-App"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-asset-tree-dark.svg"><img src="assets/card-asset-tree-light.svg" alt="Asset tree app: searchable tree of industrial assets. Flutter, Dart, RxDart." width="410"></picture></a>
+<a href="https://github.com/MiltonBueno/Challenge_1_Banco"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-banking-console-dark.svg"><img src="assets/card-banking-console-light.svg" alt="Console banking system: layered design in plain Java, with CSV export." width="410"></picture></a> <a href="https://github.com/MiltonBueno/CodificadorParaImpressoraBraille"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-braille-dark.svg"><img src="assets/card-braille-light.svg" alt="Braille printer encoder: turns Portuguese text into Braille and sends it to a printer by serial port. C#, Windows Forms." width="410"></picture></a>
 
-<a href="https://github.com/MiltonBueno/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=MiltonBueno&count_private=true&hide=contribs&show_icons=true&theme=default&bg_color=45,C9D7FA,EBDBFD" />
-</a>
-<a href="https://github.com/MiltonBueno/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MiltonBueno&layout=compact&theme=default&bg_color=45,C9D7FA,EBDBFD" />
-</a>
+### Em português
 
---->
+Desenvolvo backends em Java com Spring Boot, aplicativos em Flutter e integrações entre sistemas.
