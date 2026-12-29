@@ -4,7 +4,7 @@
 
 ### What I work with
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Backend: Java, Spring Boot, REST APIs, Kafka, PostgreSQL, JPA and Hibernate. Mobile: Flutter, Dart, BLoC, RxDart, Firebase, Supabase. Practices: unit testing, Clean Code, SOLID, hexagonal architecture." width="840"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-backend-dark.svg"><img src="assets/skills-backend-light.svg" alt="Backend: Java, Spring Boot, REST APIs, PostgreSQL, Kafka, JPA and Hibernate" width="270"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-mobile-dark.svg"><img src="assets/skills-mobile-light.svg" alt="Mobile: Flutter, Dart, BLoC, RxDart, Firebase, Supabase" width="270"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-practices-dark.svg"><img src="assets/skills-practices-light.svg" alt="Practices: unit testing, SOLID, Clean Code, hexagonal architecture" width="270"></picture>
 
 ### Selected projects
 
